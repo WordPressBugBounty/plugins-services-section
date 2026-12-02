@@ -1,81 +1,903 @@
-# Copyright (C) 2025 bPlugins
+# Copyright (C) 2026 bPlugins
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Services Section - Block 1.3.5\n"
+"Project-Id-Version: Services Section - Block 1.4.8\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/services-section\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-02-17T11:01:19+00:00\n"
+"POT-Creation-Date: 2026-12-02T03:17:51+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.8.1\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: services-section\n"
 
 #. Plugin Name of the plugin
+#: plugin.php
 msgid "Services Section - Block"
 msgstr ""
 
+#. Plugin URI of the plugin
+#: plugin.php
+msgid "https://bplugins.com/products/services-section/"
+msgstr ""
+
 #. Description of the plugin
+#: plugin.php
 msgid "Use Services Section Block to provide services of your business to clients with customizable settings."
 msgstr ""
 
 #. Author of the plugin
+#: plugin.php
 msgid "bPlugins"
 msgstr ""
 
 #. Author URI of the plugin
+#: plugin.php
 msgid "https://bplugins.com"
 msgstr ""
 
-#: build/service/block.json
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:92
+#, php-format
+msgid "up to %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:94
+#, php-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:121
+#, php-format
+msgid "UP TO %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:123
+#, php-format
+msgid "%d%% OFF"
+msgstr ""
+
+#: includes/admin/Deal.php:127
+msgid "Black Friday Deal"
+msgstr ""
+
+#: includes/admin/Deal.php:128
+msgid "Black Friday"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:433
+#: includes/class-services-section-promo-banner.php:437
+#: includes/ssbPlugin/inc/Init.php:142
+#: includes/ssbPlugin/inc/ShortCode.php:32
+msgid "Services Section"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: includes/class-services-section-promo-banner.php:455
+#, php-format
+msgid "Services Section Biggest Black Friday Sale Is Live – Save %s!"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:467
+msgid "Showcase your services professionally with 8+ advanced layouts, modern card blocks, and flexible linking options! Present your offerings beautifully with customizable styles, advanced spacing controls, and hover animations."
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:479
+msgid "8+ Advanced Layouts & Blocks"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:484
+msgid "Flexible Linking & Hover Effects"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:489
+msgid "Pro Spacing & Border Controls"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:494
+msgid "Advanced Shadows & Animations"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:499
+msgid "Priority Support"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:512
+msgid "Unlock PRO Features →"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:522
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-services-section-promo-banner.php:523
+msgid "Dismiss banner"
+msgstr ""
+
+#: includes/ssbPlugin/inc/RestAPI.php:33
+#: includes/ssbPlugin/inc/RestAPI.php:69
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/ssbPlugin/inc/RestAPI.php:65
+msgid "Invalid security token."
+msgstr ""
+
+#: includes/ssbPlugin/inc/RestAPI.php:80
+msgid "Data deletion enabled."
+msgstr ""
+
+#: includes/ssbPlugin/inc/RestAPI.php:81
+msgid "Data will be preserved on uninstall."
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:34
+msgid "Add New"
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:35
+msgid "Add New Service"
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:36
+msgid "Edit Service"
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:37
+msgid "There was no Service please add one"
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:43
+msgid "Services Section Published"
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:44
+msgid "Services Section Updated"
+msgstr ""
+
+#: includes/utility/functions.php:25
+msgid "Access to this file is restricted in the free version."
+msgstr ""
+
+#: includes/utility/functions.php:26
+msgid "Permission Denied"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: plugin.php:100
+#, php-format
+msgid "Get Pro Now and Save %s in this BFCM!"
+msgstr ""
+
+#: plugin.php:111
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock Layouts 2–8, advanced shadow and hover effects, and flexible item linking."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Layouts 2–8 with Pro Styles"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Seven extra service layouts with premium styling"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Advanced Shadow & Hover Effects"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Layered shadows with smooth hover transitions"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Flexible Item Linking Options"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Link the button, the title or the whole box"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Full Border & Radius Control"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Set each side's border and corner radius"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Advanced Padding & Spacing"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Fine-tune padding and gaps on every element"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Directional Animation Settings"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Choose which way the card animations play"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "General"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Style"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/parent/index.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Left"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Center"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/parent/index.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Right"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Align content left"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Align content center"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Align content right"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Icon Only"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Title Only"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Both Icon & Title"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Solid"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Dashed"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Dotted"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+msgid "Double"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Step Title"
+msgstr ""
+
+#: build/blocks/centered-circle/view.js:1
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Describe this step in a sentence or two so visitors know what happens here."
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Ease"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Ease In"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Ease Out"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Ease In Out"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Linear"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Spring"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Service Title"
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Describe this service in a sentence or two so visitors know what they get."
+msgstr ""
+
+#: build/blocks/elegant-cards/view.js:1
+msgid "Discover"
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Top Right"
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Top Left"
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Bottom Right"
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Bottom Left"
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/minimal-features/view.js:1
+msgid "Feature Title"
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+#: build/blocks/minimal-features/view.js:1
+msgid "Describe this feature in a sentence or two so visitors know what they get."
+msgstr ""
+
+#: build/blocks/feature-spotlight/view.js:1
+msgid "Get started"
+msgstr ""
+
+#: build/blocks/glow-cards/view.js:1
+#: build/blocks/layered-cards/view.js:1
+msgid "Card Title"
+msgstr ""
+
+#: build/blocks/glow-cards/view.js:1
+msgid "Describe this capability in a sentence or two so visitors know what they get."
+msgstr ""
+
+#: build/blocks/glow-cards/view.js:1
+msgid "Read more"
+msgstr ""
+
+#: build/blocks/layered-cards/view.js:1
+#: build/blocks/minimal-features/view.js:1
+#: build/blocks/ribbon-cards/view.js:1
+msgid "Learn More"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Default"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 1"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 2"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 3"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 4"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 5"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 6"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 7"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Layout 8"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Top"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Bottom"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Service Element"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Title"
+msgstr ""
+
+#: build/blocks/parent/index.js:1
+msgid "Button"
+msgstr ""
+
+#: build/blocks/ribbon-cards/view.js:1
+msgid "New"
+msgstr ""
+
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Icon"
+msgstr ""
+
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Number"
+msgstr ""
+
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Dot"
+msgstr ""
+
+#: build/blocks/vertical-timeline/view.js:1
+msgid "Gradient"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+msgctxt "block title"
+msgid "Centered Circle"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+msgctxt "block description"
+msgid "Circular ringed icons with a rotating dashed ring, title and description — with an optional connector line between steps."
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+msgctxt "block keyword"
+msgid "Centered Circle"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block keyword"
+msgid "timeline"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+msgctxt "block keyword"
+msgid "circular icon"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+#: build/blocks/elegant-cards/block.json
+#: build/blocks/feature-spotlight/block.json
+#: build/blocks/glow-cards/block.json
+#: build/blocks/layered-cards/block.json
+#: build/blocks/minimal-features/block.json
+#: build/blocks/parent/block.json
+#: build/blocks/ribbon-cards/block.json
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block keyword"
+msgid "services"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+#: build/blocks/elegant-cards/block.json
+#: build/blocks/glow-cards/block.json
+#: build/blocks/layered-cards/block.json
+#: build/blocks/minimal-features/block.json
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block keyword"
+msgid "features"
+msgstr ""
+
+#: build/blocks/centered-circle/block.json
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block keyword"
+msgid "steps"
+msgstr ""
+
+#: build/blocks/elegant-cards/block.json
+msgctxt "block title"
+msgid "Elegant Cards"
+msgstr ""
+
+#: build/blocks/elegant-cards/block.json
+msgctxt "block description"
+msgid "An editorial showcase: centred eyebrow and serif heading above ringed-icon cards that lift on hover."
+msgstr ""
+
+#: build/blocks/elegant-cards/block.json
+msgctxt "block keyword"
+msgid "Elegant Cards"
+msgstr ""
+
+#: build/blocks/elegant-cards/block.json
+msgctxt "block keyword"
+msgid "editorial"
+msgstr ""
+
+#: build/blocks/elegant-cards/block.json
+msgctxt "block keyword"
+msgid "serif"
+msgstr ""
+
+#: build/blocks/elegant-cards/block.json
+msgctxt "block keyword"
+msgid "showcase"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+msgctxt "block title"
+msgid "Feature Spotlight"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+msgctxt "block description"
+msgid "Dark premium feature tiles with gradient icons, corner glow, and hover arrow."
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+msgctxt "block keyword"
+msgid "Feature Spotlight"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+msgctxt "block keyword"
+msgid "feature"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+msgctxt "block keyword"
+msgid "tile"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+msgctxt "block keyword"
+msgid "spotlight"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+#: build/blocks/glow-cards/block.json
+msgctxt "block keyword"
+msgid "glow"
+msgstr ""
+
+#: build/blocks/feature-spotlight/block.json
+#: build/blocks/glow-cards/block.json
+msgctxt "block keyword"
+msgid "dark"
+msgstr ""
+
+#: build/blocks/glow-cards/block.json
+msgctxt "block title"
+msgid "Glow Cards"
+msgstr ""
+
+#: build/blocks/glow-cards/block.json
+msgctxt "block description"
+msgid "Dark premium cards with corner glow, tinted icon, and sliding arrow on hover."
+msgstr ""
+
+#: build/blocks/glow-cards/block.json
+msgctxt "block keyword"
+msgid "Glow Cards"
+msgstr ""
+
+#: build/blocks/glow-cards/block.json
+msgctxt "block keyword"
+msgid "premium"
+msgstr ""
+
+#: build/blocks/layered-cards/block.json
+msgctxt "block title"
+msgid "Layered Cards"
+msgstr ""
+
+#: build/blocks/layered-cards/block.json
+msgctxt "block description"
+msgid "Cards sitting on an offset accent layer that slides further out on hover."
+msgstr ""
+
+#: build/blocks/layered-cards/block.json
+msgctxt "block keyword"
+msgid "Layered Cards"
+msgstr ""
+
+#: build/blocks/layered-cards/block.json
+msgctxt "block keyword"
+msgid "layered"
+msgstr ""
+
+#: build/blocks/layered-cards/block.json
+msgctxt "block keyword"
+msgid "offset"
+msgstr ""
+
+#: build/blocks/layered-cards/block.json
+msgctxt "block keyword"
+msgid "stacked"
+msgstr ""
+
+#: build/blocks/minimal-features/block.json
+msgctxt "block title"
+msgid "Minimal Features"
+msgstr ""
+
+#: build/blocks/minimal-features/block.json
+msgctxt "block description"
+msgid "Minimal feature grid with top-left icons, accent bar, and a clean, refined palette."
+msgstr ""
+
+#: build/blocks/minimal-features/block.json
+msgctxt "block keyword"
+msgid "Minimal Features"
+msgstr ""
+
+#: build/blocks/minimal-features/block.json
+msgctxt "block keyword"
+msgid "cards"
+msgstr ""
+
+#: build/blocks/minimal-features/block.json
+msgctxt "block keyword"
+msgid "icon"
+msgstr ""
+
+#: build/blocks/parent/block.json
+msgctxt "block title"
+msgid "Services Section Selector"
+msgstr ""
+
+#: build/blocks/parent/block.json
+msgctxt "block description"
+msgid "Choose and display your favorite services layout"
+msgstr ""
+
+#: build/blocks/parent/block.json
+msgctxt "block keyword"
+msgid "selector"
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block title"
+msgid "Ribbon Cards"
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block description"
+msgid "Cards with a folded corner ribbon label, a soft tinted icon tile and a lift-on-hover shadow."
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block keyword"
+msgid "Ribbon Cards"
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block keyword"
+msgid "ribbon"
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block keyword"
+msgid "badge"
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block keyword"
+msgid "corner"
+msgstr ""
+
+#: build/blocks/ribbon-cards/block.json
+msgctxt "block keyword"
+msgid "label"
+msgstr ""
+
+#: build/blocks/service/block.json
 msgctxt "block title"
 msgid "Service"
 msgstr ""
 
-#: build/service/block.json
+#: build/blocks/service/block.json
 msgctxt "block description"
 msgid "Service item for services."
 msgstr ""
 
-#: build/service/block.json
+#: build/blocks/service/block.json
 msgctxt "block keyword"
 msgid "our service"
 msgstr ""
 
-#: build/service/block.json
+#: build/blocks/service/block.json
 msgctxt "block keyword"
 msgid "service item"
 msgstr ""
 
-#: build/service/block.json
+#: build/blocks/service/block.json
 msgctxt "block keyword"
 msgid "service card"
 msgstr ""
 
-#: build/services/block.json
+#: build/blocks/services/block.json
 msgctxt "block title"
 msgid "Services Section"
 msgstr ""
 
-#: build/services/block.json
+#: build/blocks/services/block.json
 msgctxt "block description"
-msgid "Services section for web page."
+msgid "Display your business services in a clean, responsive, and customizable section."
 msgstr ""
 
-#: build/services/block.json
+#: build/blocks/services/block.json
 msgctxt "block keyword"
 msgid "our services"
 msgstr ""
 
-#: build/services/block.json
+#: build/blocks/services/block.json
 msgctxt "block keyword"
 msgid "services template"
 msgstr ""
 
-#: build/services/block.json
+#: build/blocks/services/block.json
 msgctxt "block keyword"
 msgid "services section"
+msgstr ""
+
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block title"
+msgid "Vertical Timeline"
+msgstr ""
+
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block description"
+msgid "Vertical process timeline with a gradient rail, circular icons, and hover-sliding cards."
+msgstr ""
+
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block keyword"
+msgid "Vertical Timeline"
+msgstr ""
+
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block keyword"
+msgid "process"
+msgstr ""
+
+#: build/blocks/vertical-timeline/block.json
+msgctxt "block keyword"
+msgid "roadmap"
 msgstr ""

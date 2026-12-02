@@ -2,7 +2,7 @@
 Contributors: bplugins, abuhayat, freemius, shihabshamim
 Tags: block, our service, services section, services template, service card
 Tested up to: 7.1
-Stable tag: 1.4.7
+Stable tag: 1.4.8
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -155,6 +155,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.4.8 - 02 December, 26 =
+* **New:** Added a Black Friday deal page with live sale prices; the promotional banner and plugin action link now open it.
 
 = 1.4.7 - 18 November, 26 =
 * **Update:** Added Black Friday & Cyber Monday (BFCM) promotional banner and plugin action link.

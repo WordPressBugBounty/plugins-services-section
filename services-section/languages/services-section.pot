@@ -1,15 +1,15 @@
 # Copyright (C) 2026 bPlugins
-# This file is distributed under the GPLv3.
+# This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Services Section - Block 1.4.8\n"
+"Project-Id-Version: Services Section - Block 1.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/services-section\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02T03:17:51+00:00\n"
+"POT-Creation-Date: 2026-12-09T08:44:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: services-section\n"
@@ -39,792 +39,1438 @@ msgstr ""
 msgid "https://bplugins.com"
 msgstr ""
 
-#. translators: %d: Lifetime discount percentage.
-#: includes/admin/Deal.php:92
-#, php-format
-msgid "up to %d%%"
+#: includes/ssbPlugin/inc/AdminMenu.php:16
+#: includes/ssbPlugin/inc/AdminMenu.php:17
+#: plugin.php:36
+msgid "Help & Demos"
 msgstr ""
 
-#. translators: %d: Discount percentage.
-#: includes/admin/Deal.php:94
-#, php-format
-msgid "%d%%"
-msgstr ""
-
-#. translators: %d: Lifetime discount percentage.
-#: includes/admin/Deal.php:121
-#, php-format
-msgid "UP TO %d%%"
-msgstr ""
-
-#. translators: %d: Discount percentage.
-#: includes/admin/Deal.php:123
-#, php-format
-msgid "%d%% OFF"
-msgstr ""
-
-#: includes/admin/Deal.php:127
-msgid "Black Friday Deal"
-msgstr ""
-
-#: includes/admin/Deal.php:128
-msgid "Black Friday"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:433
-#: includes/class-services-section-promo-banner.php:437
-#: includes/ssbPlugin/inc/Init.php:142
-#: includes/ssbPlugin/inc/ShortCode.php:32
-msgid "Services Section"
-msgstr ""
-
-#. translators: %s: The discount, e.g. "45%" or "up to 60%".
-#: includes/class-services-section-promo-banner.php:455
-#, php-format
-msgid "Services Section Biggest Black Friday Sale Is Live – Save %s!"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:467
-msgid "Showcase your services professionally with 8+ advanced layouts, modern card blocks, and flexible linking options! Present your offerings beautifully with customizable styles, advanced spacing controls, and hover animations."
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:479
-msgid "8+ Advanced Layouts & Blocks"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:484
-msgid "Flexible Linking & Hover Effects"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:489
-msgid "Pro Spacing & Border Controls"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:494
-msgid "Advanced Shadows & Animations"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:499
-msgid "Priority Support"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:512
-msgid "Unlock PRO Features →"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:522
-msgid "Dismiss"
-msgstr ""
-
-#: includes/class-services-section-promo-banner.php:523
-msgid "Dismiss banner"
-msgstr ""
-
-#: includes/ssbPlugin/inc/RestAPI.php:33
-#: includes/ssbPlugin/inc/RestAPI.php:69
-msgid "You do not have permission to perform this action."
-msgstr ""
-
-#: includes/ssbPlugin/inc/RestAPI.php:65
+#: includes/ssbPlugin/inc/Ajax.php:18
 msgid "Invalid security token."
 msgstr ""
 
-#: includes/ssbPlugin/inc/RestAPI.php:80
+#: includes/ssbPlugin/inc/Ajax.php:22
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/ssbPlugin/inc/Ajax.php:35
 msgid "Data deletion enabled."
 msgstr ""
 
-#: includes/ssbPlugin/inc/RestAPI.php:81
+#: includes/ssbPlugin/inc/Ajax.php:36
 msgid "Data will be preserved on uninstall."
 msgstr ""
 
-#: includes/ssbPlugin/inc/ShortCode.php:34
+#: includes/ssbPlugin/inc/CustomColumn.php:15
+msgid "ShortCode"
+msgstr ""
+
+#: includes/ssbPlugin/inc/CustomColumn.php:16
+msgid "Date"
+msgstr ""
+
+#: includes/ssbPlugin/inc/CustomColumn.php:24
+#: build/admin-post.js:1
+msgid "Copy To Clipboard"
+msgstr ""
+
+#: includes/ssbPlugin/inc/Init.php:50
+#: includes/ssbPlugin/inc/ShortCode.php:28
+msgid "Services Section"
+msgstr ""
+
+#: includes/ssbPlugin/inc/ShortCode.php:30
 msgid "Add New"
 msgstr ""
 
-#: includes/ssbPlugin/inc/ShortCode.php:35
+#: includes/ssbPlugin/inc/ShortCode.php:31
 msgid "Add New Service"
 msgstr ""
 
-#: includes/ssbPlugin/inc/ShortCode.php:36
+#: includes/ssbPlugin/inc/ShortCode.php:32
 msgid "Edit Service"
 msgstr ""
 
-#: includes/ssbPlugin/inc/ShortCode.php:37
+#: includes/ssbPlugin/inc/ShortCode.php:33
 msgid "There was no Service please add one"
 msgstr ""
 
-#: includes/ssbPlugin/inc/ShortCode.php:43
-msgid "Services Section Published"
-msgstr ""
-
-#: includes/ssbPlugin/inc/ShortCode.php:44
-msgid "Services Section Updated"
-msgstr ""
-
-#: includes/utility/functions.php:25
-msgid "Access to this file is restricted in the free version."
-msgstr ""
-
-#: includes/utility/functions.php:26
-msgid "Permission Denied"
-msgstr ""
-
-#. translators: %s: The discount, e.g. "45%" or "up to 60%".
-#: plugin.php:100
-#, php-format
-msgid "Get Pro Now and Save %s in this BFCM!"
-msgstr ""
-
-#: plugin.php:111
+#: plugin.php:42
+#: build/admin-dashboard.js:3
 msgid "Upgrade to Pro"
 msgstr ""
 
-#: build/admin-dashboard.js:2
-msgid "Black Friday · Cyber Monday"
+#: build/admin-dashboard.js:1
+msgid "Plugin active"
 msgstr ""
 
-#: build/admin-dashboard.js:2
-msgid "You are on the free version. Upgrade at our lowest price of the year and unlock Layouts 2–8, advanced shadow and hover effects, and flexible item linking."
+#: build/admin-dashboard.js:1
+msgid "Free Plan"
 msgstr ""
 
-#: build/admin-dashboard.js:2
-msgid "Layouts 2–8 with Pro Styles"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Seven extra service layouts with premium styling"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Advanced Shadow & Hover Effects"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Layered shadows with smooth hover transitions"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Flexible Item Linking Options"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Link the button, the title or the whole box"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Full Border & Radius Control"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Set each side's border and corner radius"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Advanced Padding & Spacing"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Fine-tune padding and gaps on every element"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Directional Animation Settings"
-msgstr ""
-
-#: build/admin-dashboard.js:2
-msgid "Choose which way the card animations play"
-msgstr ""
-
+#. translators: %s: Plugin name.
 #: build/admin-dashboard.js:2
 #, js-format
-msgid "Sale ends %s. Prices are in USD."
+msgid "Welcome to %s"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "General"
+#. translators: %s: Current user's first name.
+#: build/admin-dashboard.js:3
+#, js-format
+msgid "Hi <strong>%s</strong>,"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Style"
+#: build/admin-dashboard.js:3
+msgid "Play product walkthrough"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/parent/index.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Left"
+#: build/admin-dashboard.js:3
+msgid "Watch quick start · 2 min"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Center"
+#: build/admin-dashboard.js:3
+#: build/blocks/services/index.js:1
+msgid "Read Documentation"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/parent/index.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Right"
+#: build/admin-dashboard.js:3
+msgid "View Demos"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Align content left"
+#: build/admin-dashboard.js:3
+msgid "Close video"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Align content center"
+#. translators: %s: Plugin name.
+#: build/admin-dashboard.js:4
+#, js-format
+msgid "%s walkthrough"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Align content right"
+#: build/admin-dashboard.js:4
+msgid "Getting Started"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Icon Only"
+#: build/admin-dashboard.js:4
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Title Only"
+#. translators: %s: Getting started tab label.
+#: build/admin-dashboard.js:5
+#, js-format
+msgid "Read the %s Documentation"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Both Icon & Title"
+#: build/admin-dashboard.js:5
+msgid "Read the Full Documentation"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
+#: build/admin-dashboard.js:5
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/admin-dashboard.js:5
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/admin-dashboard.js:5
+msgid "Watch Tutorial"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/admin-dashboard.js:6
+#, js-format
+msgid "Get more with %s Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:6
+msgid "View Pricing Plan"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/admin-dashboard.js:7
+#, js-format
+msgid "%s Pro features"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/admin-dashboard.js:7
+#: build/blocks/services/index.js:1
+msgid "Contact Support"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Join Our Community"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Join Now →"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Request a Feature"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Submit Request →"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/admin-dashboard.js:7
+msgid "Leave a Review"
+msgstr ""
+
+#. translators: 1: Number of demos, 2: Demo category name. <search /> is replaced with the search term.
+#: build/admin-dashboard.js:8
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s matching \"<search />\""
+msgid_plural "<strong>%1$d</strong> demos in %2$s matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: Number of demos, 2: Demo category name.
+#: build/admin-dashboard.js:9
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s"
+msgid_plural "<strong>%1$d</strong> demos in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of demos. <search /> is replaced with the search term.
+#: build/admin-dashboard.js:10
+#, js-format
+msgid "<strong>%d</strong> demo matching \"<search />\""
+msgid_plural "<strong>%d</strong> demos matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of demos.
+#: build/admin-dashboard.js:11
+#, js-format
+msgid "<strong>%d</strong> demo"
+msgid_plural "<strong>%d</strong> demos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:11
+msgid "Live Demos"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/admin-dashboard.js:12
+#, js-format
+msgid "See the %s in action"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "Browse ready-made demos - click any card to open the live demo in a new tab."
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "Search demos…"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+#: build/admin-dashboard.js:19
+msgid "Clear search"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "All"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "No demos found"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "Try a different search or category."
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "Open demo"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+#: build/admin-dashboard.js:16
+msgid "Monthly"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+#: build/admin-dashboard.js:16
+msgid "Yearly"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+#: build/admin-dashboard.js:16
+msgid "Lifetime"
+msgstr ""
+
+#: build/admin-dashboard.js:12
+msgid "Loading the latest pricing…"
+msgstr ""
+
+#. translators: %d: Annual savings percentage.
+#: build/admin-dashboard.js:13
+#: build/admin-dashboard.js:18
+#, js-format
+msgid "Save %d%%"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+#: build/admin-dashboard.js:24
+msgid "Pricing"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Pick the plan that fits your project"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Same powerful features on every plan — just choose how many sites you need. Upgrade or downgrade any time."
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Same on every plan"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Everything you get, on every license"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Every feature is available on every license tier. The only difference is how many sites you can activate the plugin on."
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "14 days money back"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Risk-free purchase"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Lifetime updates"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Plugins updates"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "On every plan"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Priority support"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Get help when you need it"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Secure checkout"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Powered by Freemius"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Can I upgrade my plan later?"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Yes - you can upgrade any time from your account. We prorate the difference automatically."
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Will I receive updates if I purchase a lifetime license?"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Yes, a lifetime license holds lifetime updates and never expires, ensuring you always have access to the latest features and bug fixes without recurring fees."
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "What happens after my license expires?"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Do you offer refunds?"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Absolutely. Every plan is backed by a 14 days no-questions-asked money-back guarantee."
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "/mo"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "/yr"
+msgstr ""
+
+#: build/admin-dashboard.js:13
+msgid "Single Site"
+msgstr ""
+
+#. translators: %d: Number of sites.
+#: build/admin-dashboard.js:14
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:14
+msgid "Unlimited Sites"
+msgstr ""
+
+#: build/admin-dashboard.js:14
+msgid "For solo creators"
+msgstr ""
+
+#: build/admin-dashboard.js:14
+msgid "For freelancers"
+msgstr ""
+
+#: build/admin-dashboard.js:14
+msgid "For agencies & enterprise"
+msgstr ""
+
+#: build/admin-dashboard.js:14
+msgid "Most Popular"
+msgstr ""
+
+#. translators: %s: Price per site.
+#: build/admin-dashboard.js:15
+#, js-format
+msgid "≈ $%s per site"
+msgstr ""
+
+#: build/admin-dashboard.js:15
+msgid "Use on every site you build."
+msgstr ""
+
+#. translators: %s: Monthly equivalent price.
+#: build/admin-dashboard.js:16
+#, js-format
+msgid "Billed yearly · $%s/mo"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "One-time payment, pay once forever."
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Billed monthly, cancel anytime."
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "No plans available right now."
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "/mo · billed monthly"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "/yr · billed yearly"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "one-time"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Loading feature comparison…"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Compare"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Want every feature?"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Upgrade to Pro and get every feature, future updates, and priority support — backed by a 14 days money-back guarantee."
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "Get Pro now →"
+msgstr ""
+
+#: build/admin-dashboard.js:16
+msgid "See exactly what Pro adds."
+msgstr ""
+
+#. translators: %d: Number of Pro-only features.
+#: build/admin-dashboard.js:17
+#, js-format
+msgid "<strong>%d</strong> feature is exclusive to Pro."
+msgid_plural "<strong>%d</strong> features are exclusive to Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:18
+msgid "Free forever — all the essentials to get started."
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Everything in Free, plus advanced features and priority support."
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "forever"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "You Already Have It"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Get Pro →"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Filter features…"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Clear filter"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Feature"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Free"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "No features match your search."
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Pro only"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Included"
+msgstr ""
+
+#: build/admin-dashboard.js:18
+msgid "Not included"
+msgstr ""
+
+#. translators: %s: Plugin rating, e.g. 4.5.
+#: build/admin-dashboard.js:19
+#, js-format
+msgid "%s out of 5"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Activated"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Activate"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Activating…"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Installing…"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Failed"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Install & Activate"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Active"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Fetching plugins from the WordPress directory…"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Made by bPlugins"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Discover more plugins from our team"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Search plugins…"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Sort by"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Popular"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "Top Rated"
+msgstr ""
+
+#: build/admin-dashboard.js:19
+msgid "A–Z"
+msgstr ""
+
+#. translators: %d: Number of plugins. <search /> is replaced with the search term.
+#: build/admin-dashboard.js:20
+#, js-format
+msgid "<strong>%d</strong> plugin matching \"<search />\""
+msgid_plural "<strong>%d</strong> plugins matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of plugins.
+#: build/admin-dashboard.js:21
+#, js-format
+msgid "<strong>%d</strong> plugin"
+msgid_plural "<strong>%d</strong> plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:21
+msgid "No plugins match"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "Try a different keyword."
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "All plugin posts and custom post types"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+#: build/admin-dashboard.js:24
+msgid "Plugin settings and options"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "Layout configuration and meta data"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "Taxonomy terms and associations"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "All tracking and analytics data"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+#: build/admin-dashboard.js:24
+msgid "Settings"
+msgstr ""
+
+#: build/admin-dashboard.js:21
+msgid "Manage plugin preferences"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/admin-dashboard.js:22
+#, js-format
+msgid "Control how %s behaves on your site. Destructive options live in their own clearly-marked zone."
+msgstr ""
+
+#: build/admin-dashboard.js:22
+msgid "Data deletion is enabled"
+msgstr ""
+
+#: build/admin-dashboard.js:22
+msgid "Your data is protected"
+msgstr ""
+
+#: build/admin-dashboard.js:22
+msgid "All plugin data will be permanently removed if the plugin is uninstalled."
+msgstr ""
+
+#: build/admin-dashboard.js:22
+msgid "Even if you deactivate or uninstall the plugin, your settings and data stay intact."
+msgstr ""
+
+#: build/admin-dashboard.js:22
+msgid "Danger Zone"
+msgstr ""
+
+#: build/admin-dashboard.js:22
+msgid "Delete plugin data on uninstall"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/admin-dashboard.js:23
+#, js-format
+msgid "When enabled, every piece of %s data is wiped from your database the moment the plugin is uninstalled."
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "What will be permanently deleted:"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "This action cannot be undone. Deactivating the plugin alone is non-destructive — your data is only deleted when you also click \"Delete\" on the plugins screen."
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Toggle data deletion on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Deletion is ON"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Deletion is OFF"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Data will be removed on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Saving…"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Dismiss"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Enable data deletion on uninstall?"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Close"
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "Switching this on means that the next time this plugin is uninstalled, all data, configurations, and settings will be permanently removed from your database."
+msgstr ""
+
+#: build/admin-dashboard.js:23
+msgid "There is no recovery once data is deleted. Make sure you have a recent backup."
+msgstr ""
+
+#. translators: Keep <code>DELETE</code> untranslated, the user has to type that exact word.
+#: build/admin-dashboard.js:24
+msgid "Type <code>DELETE</code> to confirm"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Cancel"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Enable deletion"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Plugin from bPlugins"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Toggle navigation"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Our Plugins"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Upgrade Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Welcome"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Demos"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "Feature Comparison"
+msgstr ""
+
+#: build/admin-dashboard.js:24
+msgid "All Services Section shortcode posts, with their meta data and revisions"
+msgstr ""
+
+#: build/admin-post.js:1
+msgid "Copied Successfully!"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Palette"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Custom"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Global Colors"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Customize"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Theme Colors"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Reset"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Enter URL"
+msgstr ""
+
+#: build/blocks/services/index.js:1
 msgid "Solid"
 msgstr ""
 
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Dashed"
-msgstr ""
-
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Dotted"
-msgstr ""
-
-#: build/blocks/centered-circle/view.js:1
-msgid "Double"
-msgstr ""
-
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Step Title"
-msgstr ""
-
-#: build/blocks/centered-circle/view.js:1
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Describe this step in a sentence or two so visitors know what happens here."
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Ease"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Ease In"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Ease Out"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Ease In Out"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Linear"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Spring"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Service Title"
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Describe this service in a sentence or two so visitors know what they get."
-msgstr ""
-
-#: build/blocks/elegant-cards/view.js:1
-msgid "Discover"
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Top Right"
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Top Left"
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Bottom Right"
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Bottom Left"
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/minimal-features/view.js:1
-msgid "Feature Title"
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-#: build/blocks/minimal-features/view.js:1
-msgid "Describe this feature in a sentence or two so visitors know what they get."
-msgstr ""
-
-#: build/blocks/feature-spotlight/view.js:1
-msgid "Get started"
-msgstr ""
-
-#: build/blocks/glow-cards/view.js:1
-#: build/blocks/layered-cards/view.js:1
-msgid "Card Title"
-msgstr ""
-
-#: build/blocks/glow-cards/view.js:1
-msgid "Describe this capability in a sentence or two so visitors know what they get."
-msgstr ""
-
-#: build/blocks/glow-cards/view.js:1
-msgid "Read more"
-msgstr ""
-
-#: build/blocks/layered-cards/view.js:1
-#: build/blocks/minimal-features/view.js:1
-#: build/blocks/ribbon-cards/view.js:1
-msgid "Learn More"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Default"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 1"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 2"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 3"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 4"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 5"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 6"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 7"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Layout 8"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Top"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Bottom"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Service Element"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Title"
-msgstr ""
-
-#: build/blocks/parent/index.js:1
-msgid "Button"
-msgstr ""
-
-#: build/blocks/ribbon-cards/view.js:1
-msgid "New"
-msgstr ""
-
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Icon"
-msgstr ""
-
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Number"
-msgstr ""
-
-#: build/blocks/vertical-timeline/view.js:1
-msgid "Dot"
-msgstr ""
-
-#: build/blocks/vertical-timeline/view.js:1
+#: build/blocks/services/index.js:1
 msgid "Gradient"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-msgctxt "block title"
-msgid "Centered Circle"
+#: build/blocks/services/index.js:1
+msgid "Image"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-msgctxt "block description"
-msgid "Circular ringed icons with a rotating dashed ring, title and description — with an optional connector line between steps."
+#: build/blocks/services/index.js:1
+msgid "Default"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-msgctxt "block keyword"
-msgid "Centered Circle"
+#: build/blocks/services/index.js:1
+msgid "Initial"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block keyword"
-msgid "timeline"
+#: build/blocks/services/index.js:1
+msgid "Scroll"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-msgctxt "block keyword"
-msgid "circular icon"
+#: build/blocks/services/index.js:1
+msgid "Fixed"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-#: build/blocks/elegant-cards/block.json
-#: build/blocks/feature-spotlight/block.json
-#: build/blocks/glow-cards/block.json
-#: build/blocks/layered-cards/block.json
-#: build/blocks/minimal-features/block.json
-#: build/blocks/parent/block.json
-#: build/blocks/ribbon-cards/block.json
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block keyword"
-msgid "services"
+#: build/blocks/services/index.js:1
+msgid "Local"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-#: build/blocks/elegant-cards/block.json
-#: build/blocks/glow-cards/block.json
-#: build/blocks/layered-cards/block.json
-#: build/blocks/minimal-features/block.json
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block keyword"
-msgid "features"
+#: build/blocks/services/index.js:1
+msgid "No Repeat"
 msgstr ""
 
-#: build/blocks/centered-circle/block.json
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block keyword"
-msgid "steps"
+#: build/blocks/services/index.js:1
+msgid "Repeat"
 msgstr ""
 
-#: build/blocks/elegant-cards/block.json
-msgctxt "block title"
-msgid "Elegant Cards"
+#: build/blocks/services/index.js:1
+msgid "Repeat X"
 msgstr ""
 
-#: build/blocks/elegant-cards/block.json
-msgctxt "block description"
-msgid "An editorial showcase: centred eyebrow and serif heading above ringed-icon cards that lift on hover."
+#: build/blocks/services/index.js:1
+msgid "Repeat Y"
 msgstr ""
 
-#: build/blocks/elegant-cards/block.json
-msgctxt "block keyword"
-msgid "Elegant Cards"
+#: build/blocks/services/index.js:1
+msgid "Cover"
 msgstr ""
 
-#: build/blocks/elegant-cards/block.json
-msgctxt "block keyword"
-msgid "editorial"
+#: build/blocks/services/index.js:1
+msgid "Auto"
 msgstr ""
 
-#: build/blocks/elegant-cards/block.json
-msgctxt "block keyword"
-msgid "serif"
+#: build/blocks/services/index.js:1
+msgid "Contain"
 msgstr ""
 
-#: build/blocks/elegant-cards/block.json
-msgctxt "block keyword"
-msgid "showcase"
+#: build/blocks/services/index.js:1
+msgid "Background"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-msgctxt "block title"
-msgid "Feature Spotlight"
+#: build/blocks/services/index.js:1
+msgid "Type:"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-msgctxt "block description"
-msgid "Dark premium feature tiles with gradient icons, corner glow, and hover arrow."
+#: build/blocks/services/index.js:1
+msgid "Clear"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-msgctxt "block keyword"
-msgid "Feature Spotlight"
+#: build/blocks/services/index.js:1
+msgid "Position"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-msgctxt "block keyword"
-msgid "feature"
+#: build/blocks/services/index.js:1
+msgid "Attachment:"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-msgctxt "block keyword"
-msgid "tile"
+#: build/blocks/services/index.js:1
+msgid "Repeat:"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-msgctxt "block keyword"
-msgid "spotlight"
+#: build/blocks/services/index.js:1
+msgid "Size:"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-#: build/blocks/glow-cards/block.json
-msgctxt "block keyword"
-msgid "glow"
+#: build/blocks/services/index.js:1
+msgid "Overlay Color:"
 msgstr ""
 
-#: build/blocks/feature-spotlight/block.json
-#: build/blocks/glow-cards/block.json
-msgctxt "block keyword"
-msgid "dark"
+#: build/blocks/services/index.js:1
+msgid "Help"
 msgstr ""
 
-#: build/blocks/glow-cards/block.json
-msgctxt "block title"
-msgid "Glow Cards"
+#: build/blocks/services/index.js:1
+msgid "Rate Plugin"
 msgstr ""
 
-#: build/blocks/glow-cards/block.json
-msgctxt "block description"
-msgid "Dark premium cards with corner glow, tinted icon, and sliding arrow on hover."
+#: build/blocks/services/index.js:1
+msgid "Other Plugins"
 msgstr ""
 
-#: build/blocks/glow-cards/block.json
-msgctxt "block keyword"
-msgid "Glow Cards"
+#: build/blocks/services/index.js:1
+msgid "Normal"
 msgstr ""
 
-#: build/blocks/glow-cards/block.json
-msgctxt "block keyword"
-msgid "premium"
+#: build/blocks/services/index.js:1
+msgid "Hover"
 msgstr ""
 
-#: build/blocks/layered-cards/block.json
-msgctxt "block title"
-msgid "Layered Cards"
+#: build/blocks/services/index.js:1
+msgid "Dashed"
 msgstr ""
 
-#: build/blocks/layered-cards/block.json
-msgctxt "block description"
-msgid "Cards sitting on an offset accent layer that slides further out on hover."
+#: build/blocks/services/index.js:1
+msgid "Dotted"
 msgstr ""
 
-#: build/blocks/layered-cards/block.json
-msgctxt "block keyword"
-msgid "Layered Cards"
+#: build/blocks/services/index.js:1
+msgid "Double"
 msgstr ""
 
-#: build/blocks/layered-cards/block.json
-msgctxt "block keyword"
-msgid "layered"
+#: build/blocks/services/index.js:1
+msgid "Groove"
 msgstr ""
 
-#: build/blocks/layered-cards/block.json
-msgctxt "block keyword"
-msgid "offset"
+#: build/blocks/services/index.js:1
+msgid "Inset"
 msgstr ""
 
-#: build/blocks/layered-cards/block.json
-msgctxt "block keyword"
-msgid "stacked"
+#: build/blocks/services/index.js:1
+msgid "Outset"
 msgstr ""
 
-#: build/blocks/minimal-features/block.json
-msgctxt "block title"
-msgid "Minimal Features"
+#: build/blocks/services/index.js:1
+msgid "Ridge"
 msgstr ""
 
-#: build/blocks/minimal-features/block.json
-msgctxt "block description"
-msgid "Minimal feature grid with top-left icons, accent bar, and a clean, refined palette."
+#: build/blocks/services/index.js:1
+msgid "All Sides"
 msgstr ""
 
-#: build/blocks/minimal-features/block.json
-msgctxt "block keyword"
-msgid "Minimal Features"
+#: build/blocks/services/index.js:1
+msgid "Top"
 msgstr ""
 
-#: build/blocks/minimal-features/block.json
-msgctxt "block keyword"
-msgid "cards"
+#: build/blocks/services/index.js:1
+msgid "Right"
 msgstr ""
 
-#: build/blocks/minimal-features/block.json
-msgctxt "block keyword"
-msgid "icon"
+#: build/blocks/services/index.js:1
+msgid "Bottom"
 msgstr ""
 
-#: build/blocks/parent/block.json
-msgctxt "block title"
-msgid "Services Section Selector"
+#: build/blocks/services/index.js:1
+msgid "Left"
 msgstr ""
 
-#: build/blocks/parent/block.json
-msgctxt "block description"
-msgid "Choose and display your favorite services layout"
+#: build/blocks/services/index.js:1
+msgid "Top Right"
 msgstr ""
 
-#: build/blocks/parent/block.json
-msgctxt "block keyword"
-msgid "selector"
+#: build/blocks/services/index.js:1
+msgid "Top Bottom"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block title"
-msgid "Ribbon Cards"
+#: build/blocks/services/index.js:1
+msgid "Top Left"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block description"
-msgid "Cards with a folded corner ribbon label, a soft tinted icon tile and a lift-on-hover shadow."
+#: build/blocks/services/index.js:1
+msgid "Top Right Bottom"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block keyword"
-msgid "Ribbon Cards"
+#: build/blocks/services/index.js:1
+msgid "Top Right Left"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block keyword"
-msgid "ribbon"
+#: build/blocks/services/index.js:1
+msgid "Top Bottom Left"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block keyword"
-msgid "badge"
+#: build/blocks/services/index.js:1
+msgid "Right Bottom"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block keyword"
-msgid "corner"
+#: build/blocks/services/index.js:1
+msgid "Right Left"
 msgstr ""
 
-#: build/blocks/ribbon-cards/block.json
-msgctxt "block keyword"
-msgid "label"
+#: build/blocks/services/index.js:1
+msgid "Right Bottom Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Bottom Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Rose Pink"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Sky Blue"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Sunset Orange"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Emerald Green"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Lavender Red"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Violet Purple"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Hidden"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Visible"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "None"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Up"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Down"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Up Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Up Right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Down Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Fade Down Right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Flip Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Flip Right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Flip Up"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Flip Down"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom In"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom In Up"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom In Down"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom In Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom In Right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom Out"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom Out Up"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom Out Down"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom Out Right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Zoom Out Left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Select Icon:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Search & Select Icon"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Size:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Color Type:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Border:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Top-left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Top-right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Bottom-right"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Bottom-left"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Width:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Style:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Sides:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Radius:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Service Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Background:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Hover Background:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "After Background:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Upload Icon?"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Enter Icon URL"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Width:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Hover Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Background:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Icon Hover Background:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Content Box Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Colors Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Title Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Title Hover Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Description Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Description Hover Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Circle Before Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Height:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Link Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Link:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Background Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Background Hover Color:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Service Description"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Service Title"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 1"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 2"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 3"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 4"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 5"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 6"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 7"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout 8"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Service Element"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Title"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Button"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Layout Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Choose a Layout:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Some settings will be change when you will change the layout."
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Columns:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Item Settings"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Min Height:"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Border Div Background"
+msgstr ""
+
+#: build/blocks/services/index.js:1
+msgid "Link In:"
 msgstr ""
 
 #: build/blocks/service/block.json
@@ -875,29 +1521,4 @@ msgstr ""
 #: build/blocks/services/block.json
 msgctxt "block keyword"
 msgid "services section"
-msgstr ""
-
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block title"
-msgid "Vertical Timeline"
-msgstr ""
-
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block description"
-msgid "Vertical process timeline with a gradient rail, circular icons, and hover-sliding cards."
-msgstr ""
-
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block keyword"
-msgid "Vertical Timeline"
-msgstr ""
-
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block keyword"
-msgid "process"
-msgstr ""
-
-#: build/blocks/vertical-timeline/block.json
-msgctxt "block keyword"
-msgid "roadmap"
 msgstr ""
